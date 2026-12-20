@@ -1,0 +1,9 @@
+﻿employee_id,name,position,department_id,base_salary,hire_date,title,age,nationality
+E001,Tiv Rathanakvisoth,HR manager,D04,1300.0,2025-06-01,Mr.,20,Cambodian
+E002,Meng Leang,HR officer,D02,600.0,2025-06-01,Mr.,21,Cambodian
+E003,Thy Navorn,Finance manager,D05,700.0,2025-06-01,Mr.,22,Cambodian
+E004,Vinn Aganun,Accountant,D03,750.0,2025-06-01,Mr.,23,Cambodian
+E005,Tyler Swift,Team leader,D06,400.0,2025-06-01,Ms.,35,Chinese
+E006,Leonel Messi,Developer,D03,500.0,2025-09-06,Mr.,38,Vietnamese
+E007,Vann Piseth,Network staff,D03,750.0,2025-06-01,Mr.,26,Cambodian
+E008,Kim Vy,Tester,D03,720.0,2025-06-01,Ms.,29,Vietnamese

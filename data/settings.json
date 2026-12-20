@@ -1,0 +1,6 @@
+{
+  "standard_hours": 160,
+  "overtime_rate": 1.5,
+  "tax_rate": 0.1,
+  "insurance_rate": 0.02
+}

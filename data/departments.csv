@@ -1,0 +1,7 @@
+﻿department_id,department_name,manager_id
+D01,Human Resources,
+D02,Finance,
+D03,IT,
+D04,Data Science,E001
+D05,Financial Engineer,E003
+D06,Accountant,E005

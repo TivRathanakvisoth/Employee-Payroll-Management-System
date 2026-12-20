@@ -1,0 +1,17 @@
+﻿employee_id,month,hours_worked,overtime_hours,rating
+E001,2026-11,160,0,Good
+E001,2026-12,120,5,Excellent
+E002,2026-11,160,8,Normal
+E002,2026-12,110,6,Good
+E003,2026-11,160,0,Excellent
+E003,2026-12,120,10,Good
+E004,2026-11,160,12,Good
+E004,2026-12,115,8,Good
+E005,2026-11,160,0,Excellent
+E005,2026-12,100,0,Normal
+E006,2026-11,160,10,Good
+E006,2026-12,155,10,Good
+E007,2026-11,160,0,Normal
+E007,2026-12,140,0,Normal
+E008,2026-11,160,4,Good
+E008,2026-12,160,0,Normal

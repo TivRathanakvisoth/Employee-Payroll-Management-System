@@ -46,3 +46,14 @@ card3.metric("Departments", len(payroll.departments))
 
 # ---------- selected page ----------
 PAGES[choice].show(payroll)
+# Sidebar footer
+st.sidebar.markdown("---")
+st.sidebar.caption("OOP I3-AMS • Group 6")
+st.sidebar.markdown(
+    """
+    <div style="font-size: 16px; font-weight: 600; color: #FFFFFF; line-height: 1.4;">
+        Created by:<br>Tiv Rathanakvisoth (Group 6)
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
